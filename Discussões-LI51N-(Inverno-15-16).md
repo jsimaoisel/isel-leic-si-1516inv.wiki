@@ -1,5 +1,3 @@
-## Agendamento de discussões SI (Inverno 15/16)
-
 ## Turma LI51N
 
 ### 6ª-feira, dia 19 de Fevereiro
