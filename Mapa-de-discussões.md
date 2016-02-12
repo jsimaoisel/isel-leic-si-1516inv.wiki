@@ -1,4 +1,4 @@
-## Turma LI51N
+## Turma LI51N, Inverno 2015/2016
 
 ### 6ª-feira, dia 19 de Fevereiro
 
