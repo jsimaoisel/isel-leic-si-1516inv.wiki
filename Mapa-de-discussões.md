@@ -5,7 +5,7 @@
   * 15:00-16:00 - disponível, colocar número de grupo e dos alunos
   * 17:00-18:00 - disponível, colocar número de grupo e dos alunos
   * 19:00-20:00 - g9 - 39367,38236, 38479  
-  * 20:00-21:00 - disponível, colocar número de grupo e dos alunos
+  * 20:00-21:00 - g5 - 38210, 35390
   * 21:00-22:00 - disponível, colocar número de grupo e dos alunos
   * 22:00-23:00 - disponível, colocar número de grupo e dos alunos
 
