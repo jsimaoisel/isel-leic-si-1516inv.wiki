@@ -15,6 +15,6 @@
   * 11:00-12:00 - disponível, colocar número de grupo e dos alunos
   * 16:00-17:00 - Grupo 3, 33067,39197
   * 17:00-18:00 - disponível, colocar número de grupo e dos alunos
-  * 18:00-19:00 - Grupo 2 (N) - 22908, 24358, 37325  
+  * 18:00-19:00 - Grupo 2 - 22908, 24358, 37325  
   * 19:00-20:00 - g15 - 39126,39252,40533
   * 20:00-21:00 - g7 - 39246, 40921
