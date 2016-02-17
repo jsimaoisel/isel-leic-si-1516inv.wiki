@@ -3,11 +3,11 @@
 ### 6ª-feira, dia 19 de Fevereiro
 
   * 15:00-16:00 - G12, 36877, 38484
+  * 16:00-17:00 - disponível, colocar número de grupo e dos alunos
   * 17:00-18:00 - G16, 38482, 39393
   * 19:00-20:00 - g9 - 39367,38236, 38479  
   * 20:00-21:00 - g5 - 38210, 35390
   * 21:00-22:00 - disponível, colocar número de grupo e dos alunos
-  * 22:00-23:00 - disponível, colocar número de grupo e dos alunos
 
 ### 2ª-feira, dia 22 de Fevereiro
 
