@@ -11,7 +11,6 @@
 
 ### 2ª-feira, dia 22 de Fevereiro
 
-  * 10:00-11:00 - disponível, colocar número de grupo e dos alunos
   * 11:00-12:00 - Grupo 4 - 31107,32008,33017
   * 16:00-17:00 - Grupo 3, 33067,39197
   * 17:00-18:00 - Grupo 13, 33510, 35368
